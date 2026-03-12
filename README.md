@@ -48,7 +48,7 @@ For the best development experience, we recommend using the following tools:
 * **run.bat**: The quick-launch file for easy execution.
 * **Program.vb**: The Visual Basic source code for transparency and open-source contribution.
 
-Note, we made a mistake in naming the project file: Neoscript we recorded as neoscirpt
+*Note, we made a mistake in naming the project file: Neoscript we recorded as neoscirpt*
 
 ---
 
